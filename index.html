@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+　<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生態が可愛い動物３選</title>
+  <style>
+    button {
+      background-color: #2563eb;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+    <h1 ALIGN="center">生態が可愛い動物３選</h1>
+  <p id="message">１位</p>
+  <button id="btn">見る</button>
+  <p id="message2">２位</p>
+  <button id="btn2">見る</button>
+  <p id="message3">３位</p>
+  <button id="btn3">見る</button>
+  <script>
+    const btn = document.getElementById('btn');
+    const btn2 = document.getElementById('btn2');
+    const btn3 = document.getElementById('btn3');
+    const message = document.getElementById('message');
+    btn.addEventListener('click', () => {
+      message.textContent = '犬　パピーライセンスという子犬にのみ許された権利が存在する';
+    });
+    btn2.addEventListener('click', () => {
+      message2.textContent = '犬　飼い主の笑顔をマネする';
+    });
+    btn3.addEventListener('click', () => {
+      message3.textContent = 'ラッコ　お気に入りの石をなくすと食事が喉を通らなくなる';
+    });
+
+  </script>
+</body>
+</html>
